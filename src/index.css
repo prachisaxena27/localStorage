@@ -1,0 +1,125 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+
+.navbar{
+  width: 100%;
+  height: 60px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-wrap: wrap;
+  background-color: goldenrod;
+}
+
+.navbar ul{
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+
+.navbar li{
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.navbar button{
+  width: 100px;
+  height: 40px;
+  background-color: blue;
+  text-align: center;
+  border-radius: 10px;
+  font-weight: bold;
+  color: white;
+  border: none;
+  outline: none;
+}
+
+.form_con{
+  width: 100%;
+  height: 500px;
+  /* border: 1px solid black; */
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-wrap: wrap;
+  /* margin-left: 100px; */
+  margin-top: 50px;
+}
+
+.form_con h1{
+  text-decoration: underline;
+  /* padding-bottom: 50px; */
+}
+
+.form{
+  width: 40%;
+  height: 500px;
+  border: 1px solid black;
+  align-items: center;
+  justify-content: space-around;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 10px;
+  /* margin-left: 100px; */
+  /* margin-top: 50px; */
+}
+
+.sp1{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 50px;
+}
+
+.sp1 label{
+  width: 100px;
+}
+
+.sp1 input{
+  width: 200px;
+}
+
+.sp1 button{
+  width: 70px;
+  height: 40px;
+  background-color: blue;
+  color: white;
+  border-radius: 10px;
+  text-align: center;
+}
+
+
+.box{
+  width: 200px;
+  height: 200px;
+  background-color: lightblue;
+
+}
+
+
+
+
+.main_box{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+ 
+  flex-wrap:wrap ;
+
+
+}
+
+
+
