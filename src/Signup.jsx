@@ -21,6 +21,7 @@ const Signup = () => {
       setn2("")
       setn3("")
       localStorage.setItem("name", JSON.stringify(n1))
+      
     }
   }
 

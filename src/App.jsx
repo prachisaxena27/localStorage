@@ -3,30 +3,32 @@ import Nav from './Nav'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Product from './Product'
 import Signup from './Signup'
+import PrivateComp from './PrivateComp'
 
 
 function App() {
 
 
 
- 
+
 
   return (
     <>
-    
-
-
-
 
       <BrowserRouter>
-          <Nav/>
-      <Routes>
+        <Nav />
+        <Routes>
 
-        <Route path='/product' element={<Product/>}/>
-                <Route path='/signup' element={<Signup/>}/>
+       
+<Route  element={<PrivateComp/>}>
+            <Route path='/product' element={<Product />} />
+            </Route>
+          
+          <Route path='/signup' element={<Signup />} />
 
-      </Routes>
-      
+
+        </Routes>
+
       </BrowserRouter>
     </>
   )

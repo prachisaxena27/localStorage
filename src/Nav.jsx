@@ -12,8 +12,7 @@ const Nav = () => {
                 <ul>
                     {auth ?
 
-
-                        <>  <li> <button onClick={() => { localStorage.clear("name") }}>Logout </button> </li>
+                        <>  <li> <button onClick={() => { localStorage.clear("name") }}> <Link to="/signup"> Logout </Link> </button> </li>
                             <li> <Link to="/product"> Product</Link></li>
                             <li> {auth} </li></> :
                         <>   <li> <Link to="/signup"> Signup</Link></li>
